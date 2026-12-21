@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MyMusic's - Discover, upload and enjoy music.">
+<meta name="theme-color" content="#090713">
+<title>MyMusic's | Your Music, Your World</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #090713;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(9,7,19,.95);
+  border-bottom: 1px solid #28213b;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #b68cff;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #ddd6ed;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #bd8cff;
+}
+
+.hero {
+  min-height: 560px;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 80% 30%, #44216d 0%, transparent 45%),
+    linear-gradient(135deg, #100b20, #090713);
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.tag {
+  color: #c69aff;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.gradient {
+  background: linear-gradient(90deg,#c79aff,#7777ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #c2bbd1;
+  font-size: 18px;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg,#9c54ed,#6355ee);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: .85;
+}
+
+.btn-outline {
+  border: 1px solid #a77be8;
+  padding: 13px 24px;
+  border-radius: 30px;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa2bd;
+  margin-bottom: 40px;
+}
+
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  color: #c9c2d6;
+  font-size: 17px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #171226;
+  border: 1px solid #302447;
+  padding: 28px;
+  border-radius: 18px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #a76aff;
+}
+
+.card .emoji {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #d5b5ff;
+}
+
+.card p {
+  color: #aaa2bd;
+  font-size: 14px;
+}
+
+.download {
+  text-align: center;
+  background:
+    radial-gradient(ellipse at center,#38205c,transparent 70%);
+}
+
+.download p {
+  color: #c7bfd6;
+  margin: 15px auto 25px;
+  max-width: 600px;
+}
+
+.status {
+  color: #ffc977;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+footer {
+  padding: 35px 7%;
+  border-top: 1px solid #302447;
+  text-align: center;
+  color: #aaa2bd;
+}
+
+footer a {
+  margin: 0 8px;
+  color: #c69aff;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 470px;
+    padding-top: 65px;
+  }
+
+  .btn-outline {
+    margin: 12px 0 0;
+  }
+
+  .section-title {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home">♫ MyMusic's</a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">WELCOME TO MYMUSIC'S</div>
+
+    <h1>
+      Your Music.<br>
+      <span class="gradient">Your World.</span>
+    </h1>
+
+    <p>
+      Discover music, enjoy your favourite songs
+      and share your music with the world.
+      Everything you love, in one place.
+    </p>
+
+    <a class="btn" href="#download">
+      Download App
+    </a>
+
+    <a class="btn-outline" href="#features">
+      Explore Features
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About MyMusic's</h2>
+  <p class="subtitle">Music connects everyone.</p>
+
+  <div class="about">
+    MyMusic's is a music platform designed for
+    music lovers. Enjoy songs, discover new music
+    and share your own music with other listeners.
+
+    Our goal is to create a simple and enjoyable
+    music experience for everyone.
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Amazing Features</h2>
+  <p class="subtitle">Everything for music lovers.</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🎵</div>
+      <h3>Online Music</h3>
+      <p>Listen to your favourite songs in one place.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">⬆️</div>
+      <h3>Upload Songs</h3>
+      <p>Users and administrators can share
+      music they have permission to distribute.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🔍</div>
+      <h3>Music Search</h3>
+      <p>Find songs and discover new music easily.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎧</div>
+      <h3>Music Player</h3>
+      <p>Enjoy your favourite music with a
+      convenient listening experience.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">👥</div>
+      <h3>Music Community</h3>
+      <p>Connect with other music lovers.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">❤️</div>
+      <h3>Favourite Songs</h3>
+      <p>Keep your favourite music close to you.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="download" id="download">
+  <h2 class="section-title">Get MyMusic's App</h2>
+
+  <p>
+    Experience music on your Android device.
+    Download the official MyMusic's application.
+  </p>
+
+  <!-- Replace # with your real APK download URL -->
+  <a class="btn" href="#"
+     onclick="alert('MyMusic\\'s App download will be available soon.'); return false;">
+    Download for Android
+  </a>
+
+  <div class="status">
+    App download link will be added after the app is ready.
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p class="subtitle">
+    Have a question? Get in touch with us.
+  </p>
+
+  <div class="about">
+    Email:
+    <a class="gradient"
+       href="mailto:YOUR-EMAIL@example.com">
+       YOUR-EMAIL@example.com
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 MyMusic's. All Rights Reserved.</p>
+
+  <p style="margin-top:12px">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </p>
+
+  <p style="margin-top:15px">
+    Made with ❤️ for Music Lovers
+  </p>
+</footer>
+
+</body>
+</html>
